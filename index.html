@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Notre restaurant ouvre bientôt. Restez à l'écoute." />
+  <title>Très bientôt — Grab & Go</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Jost:wght@300;400&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f7f3ed;
+      font-family: 'Jost', sans-serif;
+    }
+
+    /* Fond dégradé subtil */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 60% at 50% 40%, rgba(184,154,106,.14) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* ── Bloc central ── */
+    .center {
+      text-align: center;
+      padding: 2rem;
+      animation: appear 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* Petite ligne dorée au-dessus */
+    .line {
+      width: 36px;
+      height: 1px;
+      background: #b89a6a;
+      margin: 0 auto 2rem;
+    }
+
+    /* Nom du restaurant */
+    .brand {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: .78rem;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: #b89a6a;
+      margin-bottom: 1.6rem;
+    }
+
+    /* Message principal */
+    .message {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 300;
+      font-size: clamp(2rem, 6vw, 3.6rem);
+      line-height: 1.25;
+      color: #1a1612;
+      margin-bottom: 1.8rem;
+    }
+
+    .message span {
+      color: #b89a6a;
+    }
+
+    /* Petite ligne dorée en dessous */
+    .line { animation: grow .8s cubic-bezier(0.22, 1, 0.36, 1) .5s both; }
+    .line.bottom { margin-top: 2rem; margin-bottom: 0; }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes grow {
+      from { transform: scaleX(0); opacity: 0; }
+      to   { transform: scaleX(1); opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="center">
+    <div class="line"></div>
+
+    <p class="brand">Grab &amp; Go</p>
+
+    <h1 class="message">
+      Très bientôt,<br />
+      <span>notre menu sera ici&nbsp;!</span>
+    </h1>
+
+    <div class="line bottom"></div>
+  </main>
+</body>
+</html>
