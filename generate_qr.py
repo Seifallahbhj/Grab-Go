@@ -10,7 +10,7 @@ import qrcode
 from qrcode.constants import ERROR_CORRECT_H
 
 # ── Configuration ──────────────────────────────────────────────────────────────
-URL         = "https://votre-domaine.com"   # ← Remplacez par votre URL réelle
+URL         = "https://seifallahbhj.github.io/Grab-Go/"   # ← Remplacez par votre URL réelle
 OUTPUT_FILE = "qrcode_restaurant.png"
 
 # Taille de chaque module (pixel). 20 = ~2000 px pour impression haute résolution
@@ -35,10 +35,10 @@ def generate_qr(url: str, output: str, box_size: int, border: int) -> None:
     img.save(output)
 
     width, height = img.size
-    print(f"✅  QR Code généré avec succès !")
+    print(f"[OK] QR Code genere avec succes !")
     print(f"    Fichier  : {output}")
     print(f"    URL      : {url}")
-    print(f"    Résolution : {width} × {height} px")
+    print(f"    Resolution : {width} x {height} px")
     print(f"    Correction d'erreur : H (30 %)")
 
 
